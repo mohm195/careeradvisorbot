@@ -1,0 +1,8 @@
+<aiml>
+  <category>
+    <pattern>I LIKE DATA</pattern>
+    <template>
+      You may want to consider a career as a Data Analyst.
+    </template>
+  </category>
+</aiml>
